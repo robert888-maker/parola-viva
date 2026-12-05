@@ -1,0 +1,66 @@
+[
+ {
+  "id": "identita",
+  "n": 1,
+  "cycle": 1,
+  "title": "Identità del lettore",
+  "subtitle": "Chi è, e perché non è un semplice «volontario che legge».",
+  "intro": "Il lettore serve la Parola all'assemblea. Non è un protagonista: è un ponte."
+ },
+ {
+  "id": "parola-messa",
+  "n": 2,
+  "cycle": 1,
+  "title": "La Parola nella Messa",
+  "subtitle": "Liturgia della Parola e un solo atto di culto.",
+  "intro": "Due mense, un solo mistero: ascolto e Sacramento."
+ },
+ {
+  "id": "libri-luoghi",
+  "n": 3,
+  "cycle": 1,
+  "title": "Libri e luoghi",
+  "subtitle": "Lezionario, ambone, ciò che si usa e dove.",
+  "intro": "Si proclama dal Lezionario, all'ambone: segni visibili della Parola."
+ },
+ {
+  "id": "preparazione",
+  "n": 4,
+  "cycle": 1,
+  "title": "Preparazione della lettura",
+  "subtitle": "Capire, pregare, respirare il testo prima di proclamare.",
+  "intro": "Prima discepolo, poi voce. La proclamazione non si improvvisa."
+ },
+ {
+  "id": "proclamazione",
+  "n": 5,
+  "cycle": 1,
+  "title": "Proclamazione",
+  "subtitle": "Voce, ritmo, chiarezza: servire l'ascolto.",
+  "intro": "Intelligibilità e pace. Niente teatro, niente fretta."
+ },
+ {
+  "id": "non-si-fa",
+  "n": 6,
+  "cycle": 1,
+  "title": "All'ambone: ciò che non si fa",
+  "subtitle": "Norme ufficiali, spiegate in positivo.",
+  "intro": "Ogni limite custodisce un dono: lasciare spazio alla Parola."
+ },
+ {
+  "id": "vita",
+  "n": 7,
+  "cycle": 1,
+  "title": "Vita e atteggiamento",
+  "subtitle": "Umiltà, fedeltà, servizio discreto.",
+  "intro": "La voce in chiesa nasce da un ascolto durante la settimana."
+ },
+ {
+  "id": "ambrosiano",
+  "n": 8,
+  "cycle": 1,
+  "title": "Specificità ambrosiane",
+  "subtitle": "Benedizione, formule, rito della Chiesa di Milano.",
+  "intro": "A Milano si serve il rito proprio. Non si omette ciò che il libro chiede."
+ }
+]

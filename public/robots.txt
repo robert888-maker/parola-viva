@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /progressi
+Disallow: /quiz
+Disallow: /rivedere
+
+Sitemap: https://your-domain/sitemap.xml
